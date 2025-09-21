@@ -1,0 +1,8 @@
+<div>
+  <h1>Messages</h1>
+  <ul>
+    <li *ngFor="let message of messages">{{ message.content }}</li>
+  </ul>
+  <input [(ngModel)]="newMessage" placeholder="Type a message" />
+  <button (click)="addMessage()">Send</button>
+</div>
